@@ -1,0 +1,13 @@
+{
+  "name": "alertcart-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for AlertCart",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.2.11"
+  }
+}
